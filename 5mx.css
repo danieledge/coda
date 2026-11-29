@@ -1,0 +1,62 @@
+/* Coda for the Series 5mx: what this page adds to styles.css */
+
+:root { --lcd: #999999; --case-hi: #4a4b50; --case-lo: #26272a; }
+
+/* Jump links in the hero */
+.hero .jump { justify-content: center; max-width: 860px; margin: 34px auto 0; }
+
+/* A 5mx-like frame round a screenshot: a dark case and the grey screen inside */
+.lcd {
+  display: block; padding: 12px; border-radius: 14px;
+  background: linear-gradient(180deg, var(--case-hi), var(--case-lo));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), inset 0 -1px 0 rgba(0, 0, 0, 0.5), 0 14px 36px rgba(0, 0, 0, 0.16);
+}
+.lcd img {
+  display: block; width: 100%; height: auto; background: var(--lcd); border-radius: 2px;
+  box-shadow: 0 0 0 1px #101012, 0 0 0 3px #1b1c1f;
+}
+/* the pictures are already enlarged by whole pixels: let the browser shrink them smoothly */
+.lcd img.px, .screen img.px { image-rendering: auto; }
+.lcd:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.lcd:hover { text-decoration: none; }
+
+/* The big features */
+.feat-sec { padding: clamp(64px, 9vw, 120px) 0; }
+.feat { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 664px); gap: clamp(32px, 5vw, 64px); align-items: start; }
+.feat.flip { grid-template-columns: minmax(0, 664px) minmax(0, 1fr); }
+.feat.flip .feat-text { order: 2; }
+.feat-text { padding-top: 8px; }
+.feat-text h2 { font-size: clamp(32px, 3.6vw, 44px); margin: 0 0 20px; }
+.feat-text .body { font-size: clamp(17px, 1.6vw, 19px); line-height: 1.5; }
+.feat-media { display: flex; flex-direction: column; gap: 28px; }
+.shot { margin: 0; }
+.shot figcaption { margin-top: 10px; font-size: 15px; }
+
+/* Everything else: parts of screens in cards */
+.group-h { font-size: clamp(22px, 2.4vw, 26px); margin: clamp(48px, 6vw, 72px) 0 0; }
+.group-h + .grid { margin-top: 22px; }
+.cards .card { gap: 10px; }
+.cards .card h4 { font-size: 19px; font-weight: 650; line-height: 1.25; margin: 6px 0 0; }
+.lcd.zoom { padding: 8px; margin: 0 0 4px; }
+.zoom .scr {
+  display: flex; align-items: center; justify-content: center; aspect-ratio: 2 / 1; overflow: hidden;
+  background: var(--lcd); border-radius: 2px; box-shadow: 0 0 0 1px #101012, 0 0 0 3px #1b1c1f;
+}
+.card .zoom img, .zoom img { width: auto; height: auto; max-width: 100%; max-height: 100%; margin: 0; box-shadow: none; border-radius: 0; background: none; }
+
+/* The full list */
+.feature-list { margin: 0; padding-left: 1.1em; color: var(--light-muted); font-size: 16px; line-height: 1.5; }
+.feature-list li { margin: 0 0 5px; }
+
+@media (max-width: 1100px) {
+  .feat, .feat.flip { grid-template-columns: minmax(0, 1fr); }
+  .feat.flip .feat-text { order: 0; }
+  .feat-text { max-width: 760px; padding-top: 0; }
+  .feat-media { max-width: 664px; }
+}
+@media (max-width: 720px) {
+  .lcd { padding: 8px; border-radius: 12px; }
+  .feat-media { gap: 22px; }
+  .hero .jump { margin-top: 26px; }
+  .zoom .scr { aspect-ratio: auto; min-height: 120px; }
+}

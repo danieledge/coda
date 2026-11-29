@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
 <title>Coda for the Psion Series 5mx: coming soon</title>
-<meta name="description" content="A version of Coda for the Psion Series 5mx, coming soon.">
+<meta name="description" content="A version of Coda for the Psion Series 5mx, coming soon. Office files in Word and Sheet, a web browser, Linux programs, email and a calendar.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#000000">
 <meta property="og:title" content="Coda for the Psion Series 5mx">
@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://danieledge.github.io/coda/5mx.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css?v=20261124a">
-<style>.feature-list{margin:0;padding-left:1.1em;color:var(--light-muted);font-size:16px;line-height:1.5}.feature-list li{margin:0 0 5px}.big-feature{margin-top:clamp(56px,8vw,110px)}.big-feature:first-child{margin-top:0}.big-feature h2{font-size:clamp(30px,3.8vw,46px);margin:0 0 16px}.big-feature .frame{margin:0}.big-feature .frame img{width:100%}</style>
+<link rel="stylesheet" href="5mx.css?v=20261129a">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -27,7 +27,9 @@
       <li><a href="#office">Office files</a></li>
       <li><a href="#web">Web</a></li>
       <li><a href="#linux">Linux</a></li>
-      <li><a href="#more">More</a></li>
+      <li><a href="#email">Email</a></li>
+      <li><a href="#files">Files</a></li>
+      <li><a href="#how">How it works</a></li>
       <li><a href="#features">All features</a></li>
       <li><a href="https://github.com/danieledge/PsiCoda">Diary</a></li>
     </ul>
@@ -37,16 +39,26 @@
 
 <main id="main">
 
-<!-- HERO -->
 <section class="hero dark" aria-labelledby="hero-title">
   <div class="wrap">
     <p class="beta-row reveal" style="margin:0 0 26px"><span class="beta-tag">Coming soon</span></p>
     <h1 id="hero-title" class="reveal">Coda for the<br>Series 5mx</h1>
-    <p class="lede reveal">I'm working on a version of Coda for the 5mx. It has most of the netBook's programs and a lot of its changes, redone for the smaller grey screen.</p>
+    <p class="lede reveal">I'm working on a version of Coda for the 5mx. It has most of the netBook's programs and a lot of its changes, redone for the smaller grey screen. I'm still testing it.</p>
+    <ul class="chapter-links jump reveal" aria-label="On this page">
+      <li><a href="#office">Office files in Word and Sheet</a></li>
+      <li><a href="#web">Web browser</a></li>
+      <li><a href="#linux">Linux</a></li>
+      <li><a href="#email">Email and calendar</a></li>
+      <li><a href="#launcher">Launcher</a></li>
+      <li><a href="#pdf">PDF</a></li>
+      <li><a href="#files">File manager</a></li>
+      <li><a href="#ssh">SSH</a></li>
+      <li><a href="#more">Everything else</a></li>
+    </ul>
     <div class="device reveal">
       <div class="bezel">
         <div class="screen">
-          <img src="img/5mx/word.png" width="640" height="240" alt="Word on the Series 5mx showing a .docx file called Garden notes, with its headings, bold and italic text and a list." fetchpriority="high">
+          <picture><source media="(max-width: 600px)" srcset="img/5mx/word-m.png 350w, img/5mx/word-m@3x.png 1050w" sizes="calc(100vw - 64px)" width="350" height="240"><img src="img/5mx/word.png" srcset="img/5mx/word.png 640w, img/5mx/word@3x.png 1920w" sizes="(max-width: 1100px) calc(100vw - 112px), 948px" width="640" height="240" alt="Word on the Series 5mx showing a .docx file called Garden notes, with its headings, bold and italic text and a list." fetchpriority="high"></picture>
         </div>
       </div>
       <div class="deck" aria-hidden="true"></div>
@@ -55,147 +67,284 @@
   </div>
 </section>
 
-<section class="light" id="big" aria-label="Main features">
+<section class="light feat-sec" id="office" aria-labelledby="office-title">
   <div class="wrap">
-    <div class="split big-feature" id="office">
-      <div>
-        <h2 class="reveal">Word and Sheet read today's files</h2>
-        <p class="body-lg reveal">Word and Sheet open and save .docx, .xlsx, .odt, .ods, .csv, Markdown and the older .doc and .xls. Sheet also gets a Data menu for filling, filtering and summarising.</p>
-      </div>
-      <figure class="frame reveal">
-        <img src="img/5mx/sheet.png" width="640" height="240" alt="Sheet showing a spreadsheet with its Data menu open." loading="lazy" decoding="async">
+    <div class="feat">
+    <div class="feat-text">
+      <h2 id="office-title" class="reveal">Office files in Word and Sheet</h2>
+      <p class="body reveal">Word and Sheet open and save .docx, .xlsx, .odt, .ods, .rtf, .csv and Markdown, and the older .doc and .xls. You open them from the System screen like any other file.</p>
+      <p class="body reveal">Sheet also has a new Data menu. It fills in a series, filters rows and summarises a column by group.</p>
+      <p class="body reveal">Word and Sheet save your work every five minutes.</p>
+    </div>
+    <div class="feat-media">
+      <figure class="shot reveal">
+        <a class="lcd" href="img/5mx/sheet@3x.png"><picture><source media="(max-width: 600px)" srcset="img/5mx/sheet-m.png 350w, img/5mx/sheet-m@3x.png 1050w" sizes="calc(100vw - 52px)" width="350" height="215"><img src="img/5mx/sheet.png" srcset="img/5mx/sheet.png 640w, img/5mx/sheet@3x.png 1920w" sizes="(max-width: 720px) calc(100vw - 52px), 640px" width="640" height="240" alt="Sheet with a spreadsheet of crops and dates, and its Data menu open: Fill down, Fill right, Fill series, Filter, Show all rows, Summarise and Worksheet." loading="lazy" decoding="async"></picture><span class="sr-only"> (the whole screen, larger)</span></a>
+        <figcaption>Sheet's Data menu.</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <a class="lcd" href="img/5mx/xlsx@3x.png"><picture><source media="(max-width: 600px)" srcset="img/5mx/xlsx-m.png 400w, img/5mx/xlsx-m@3x.png 1200w" sizes="calc(100vw - 52px)" width="400" height="172"><img src="img/5mx/xlsx.png" srcset="img/5mx/xlsx.png 640w, img/5mx/xlsx@3x.png 1920w" sizes="(max-width: 720px) calc(100vw - 52px), 640px" width="640" height="240" alt="Sheet&#x27;s Save as dialog with Excel (.xlsx) chosen as the file type." loading="lazy" decoding="async"></picture><span class="sr-only"> (the whole screen, larger)</span></a>
+        <figcaption>Saving a sheet as an Excel file.</figcaption>
       </figure>
     </div>
-    <div class="split big-feature" id="web">
-      <figure class="frame reveal">
-        <img src="img/5mx/web.png" width="640" height="240" alt="PsiWeb showing its welcome page with a list of sites that work well." loading="lazy" decoding="async">
-      </figure>
-      <div>
-        <h2 class="reveal">A web browser</h2>
-        <p class="body-lg reveal">PsiWeb opens pages as plain documents, without JavaScript. It loads pictures when you ask for them.</p>
-      </div>
     </div>
-    <div class="split big-feature" id="linux">
-      <div>
-        <h2 class="reveal">Linux</h2>
-        <p class="body-lg reveal">PsiLinux runs Alpine Linux programs on the 5mx. You get a shell, and you can add packages from Alpine.</p>
-      </div>
-      <figure class="frame reveal">
-        <img src="img/5mx/linux.png" width="640" height="240" alt="A Linux shell on the 5mx showing Alpine Linux and 16 MB of memory." loading="lazy" decoding="async">
-      </figure>
+  </div>
+</section>
+<section class="light alt feat-sec" id="web" aria-labelledby="web-title">
+  <div class="wrap">
+    <div class="feat flip">
+    <div class="feat-text">
+      <h2 id="web-title" class="reveal">A web browser</h2>
+      <p class="body reveal">PsiWeb shows web pages as plain documents, without JavaScript or style sheets. It fetches pictures only when you ask for them, and it handles HTTPS on the Psion itself.</p>
+      <p class="body reveal">Its start page has buttons for sites that work well on a small screen. You can add your own.</p>
     </div>
-    <div class="split big-feature" id="email">
-      <figure class="frame reveal">
-        <img src="img/5mx/mail.png" width="640" height="240" alt="PsiMail with folders on the left and messages on the right." loading="lazy" decoding="async">
+    <div class="feat-media">
+      <figure class="shot reveal">
+        <a class="lcd" href="img/5mx/web@3x.png"><picture><source media="(max-width: 600px)" srcset="img/5mx/web-m.png 350w, img/5mx/web-m@3x.png 1050w" sizes="calc(100vw - 52px)" width="350" height="225"><img src="img/5mx/web.png" srcset="img/5mx/web.png 640w, img/5mx/web@3x.png 1920w" sizes="(max-width: 720px) calc(100vw - 52px), 640px" width="640" height="240" alt="PsiWeb&#x27;s welcome page, with a list of light sites that work well." loading="lazy" decoding="async"></picture><span class="sr-only"> (the whole screen, larger)</span></a>
+        <figcaption>PsiWeb's own welcome page.</figcaption>
       </figure>
-      <div>
-        <h2 class="reveal">Email and calendar</h2>
-        <p class="body-lg reveal">PsiMail handles IMAP email accounts and has a calendar. PsiSync keeps Agenda and Contacts in step with your online ones.</p>
-      </div>
-    </div>
-    <div class="split big-feature" id="launcher">
-      <div>
-        <h2 class="reveal">A launcher on Ctrl+Menu</h2>
-        <p class="body-lg reveal">Press Ctrl+Menu in any program. Type to find programs, files and commands. You can also type an appointment and add it to Agenda.</p>
-      </div>
-      <figure class="frame reveal">
-        <img src="img/5mx/launcher.png" width="640" height="240" alt="The launcher over Agenda, offering a new entry made from the words dentist 3 Dec 9." loading="lazy" decoding="async">
+      <figure class="shot reveal">
+        <a class="lcd" href="img/5mx/webstart@3x.png"><picture><source media="(max-width: 600px)" srcset="img/5mx/webstart-m.png 375w, img/5mx/webstart-m@3x.png 1125w" sizes="calc(100vw - 52px)" width="375" height="125"><img src="img/5mx/webstart.png" srcset="img/5mx/webstart.png 640w, img/5mx/webstart@3x.png 1920w" sizes="(max-width: 720px) calc(100vw - 52px), 640px" width="640" height="240" alt="PsiWeb&#x27;s start page, with numbered buttons for Search, 68k.news, BBC News, Wikipedia, CNN lite, NPR text and Hacker News, and one to add a site." loading="lazy" decoding="async"></picture><span class="sr-only"> (the whole screen, larger)</span></a>
+        <figcaption>The start page.</figcaption>
       </figure>
     </div>
-    <div class="split big-feature" id="pdf">
-      <figure class="frame reveal">
-        <img src="img/5mx/pdf.png" width="640" height="240" alt="PsiPDF showing a page that was printed to PDF." loading="lazy" decoding="async">
-      </figure>
-      <div>
-        <h2 class="reveal">PDF files</h2>
-        <p class="body-lg reveal">You can read PDF files, and print to a PDF from any program.</p>
-      </div>
     </div>
-    <div class="split big-feature" id="files">
-      <div>
-        <h2 class="reveal">A file manager</h2>
-        <p class="body-lg reveal">Tab on the System screen opens it. Deleted files go into a Bin, so you can restore them.</p>
-      </div>
-      <figure class="frame reveal">
-        <img src="img/5mx/files.png" width="640" height="240" alt="The file manager showing the Bin with one file in it." loading="lazy" decoding="async">
+  </div>
+</section>
+<section class="light feat-sec" id="linux" aria-labelledby="linux-title">
+  <div class="wrap">
+    <div class="feat">
+    <div class="feat-text">
+      <h2 id="linux-title" class="reveal">Linux programs</h2>
+      <p class="body reveal">PsiLinux runs Alpine Linux programs on the 5mx, in a window like any other program. You get a bash shell, and apk adds more of Alpine's packages.</p>
+      <p class="body reveal">Linux and its programs are kept in a disk file on the card.</p>
+    </div>
+    <div class="feat-media">
+      <figure class="shot reveal">
+        <a class="lcd" href="img/5mx/linux@3x.png"><picture><source media="(max-width: 600px)" srcset="img/5mx/linux-m.png 300w, img/5mx/linux-m@3x.png 900w" sizes="calc(100vw - 52px)" width="300" height="125"><img src="img/5mx/linux.png" srcset="img/5mx/linux.png 640w, img/5mx/linux@3x.png 1920w" sizes="(max-width: 720px) calc(100vw - 52px), 640px" width="640" height="240" alt="A Linux shell on the 5mx listing Alpine Linux 3.24, bash and 16 MB of memory." loading="lazy" decoding="async"></picture><span class="sr-only"> (the whole screen, larger)</span></a>
+        <figcaption>Alpine Linux in PsiLinux.</figcaption>
       </figure>
+      <figure class="shot reveal">
+        <a class="lcd" href="img/5mx/bonsai@3x.png"><picture><source media="(max-width: 600px)" srcset="img/5mx/bonsai-m.png 320w, img/5mx/bonsai-m@3x.png 960w" sizes="calc(100vw - 52px)" width="320" height="240"><img src="img/5mx/bonsai.png" srcset="img/5mx/bonsai.png 640w, img/5mx/bonsai@3x.png 1920w" sizes="(max-width: 720px) calc(100vw - 52px), 640px" width="640" height="240" alt="A bonsai tree drawn in text characters by the cbonsai program in PsiLinux." loading="lazy" decoding="async"></picture><span class="sr-only"> (the whole screen, larger)</span></a>
+        <figcaption>cbonsai, one of Alpine's packages.</figcaption>
+      </figure>
+    </div>
+    </div>
+  </div>
+</section>
+<section class="light alt feat-sec" id="email" aria-labelledby="email-title">
+  <div class="wrap">
+    <div class="feat flip">
+    <div class="feat-text">
+      <h2 id="email-title" class="reveal">Email and calendar</h2>
+      <p class="body reveal">PsiMail reads and sends email over IMAP and SMTP. It shows pictures in messages and has a calendar with week and month views. The Email icon on the Extras bar opens it.</p>
+      <p class="body reveal">PsiSync keeps the 5mx's own Agenda and Contacts in step with your online calendar and address book, over CalDAV and CardDAV.</p>
+    </div>
+    <div class="feat-media">
+      <figure class="shot reveal">
+        <a class="lcd" href="img/5mx/mail@3x.png"><picture><source media="(max-width: 600px)" srcset="img/5mx/mail-m.png 400w, img/5mx/mail-m@3x.png 1200w" sizes="calc(100vw - 52px)" width="400" height="240"><img src="img/5mx/mail.png" srcset="img/5mx/mail.png 640w, img/5mx/mail@3x.png 1920w" sizes="(max-width: 720px) calc(100vw - 52px), 640px" width="640" height="240" alt="PsiMail&#x27;s inbox, with folders on the left and example messages on the right." loading="lazy" decoding="async"></picture><span class="sr-only"> (the whole screen, larger)</span></a>
+        <figcaption>PsiMail's inbox, with example messages.</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <a class="lcd" href="img/5mx/calendar@3x.png"><picture><source media="(max-width: 600px)" srcset="img/5mx/calendar-m.png 400w, img/5mx/calendar-m@3x.png 1200w" sizes="calc(100vw - 52px)" width="400" height="240"><img src="img/5mx/calendar.png" srcset="img/5mx/calendar.png 640w, img/5mx/calendar@3x.png 1920w" sizes="(max-width: 720px) calc(100vw - 52px), 640px" width="640" height="240" alt="PsiMail&#x27;s calendar showing a week, with the day&#x27;s appointments listed." loading="lazy" decoding="async"></picture><span class="sr-only"> (the whole screen, larger)</span></a>
+        <figcaption>PsiMail's calendar.</figcaption>
+      </figure>
+    </div>
+    </div>
+  </div>
+</section>
+<section class="light feat-sec" id="launcher" aria-labelledby="launcher-title">
+  <div class="wrap">
+    <div class="feat">
+    <div class="feat-text">
+      <h2 id="launcher-title" class="reveal">A launcher on Ctrl+Menu</h2>
+      <p class="body reveal">Press Ctrl+Menu in any program and type a few letters. It finds programs, files, settings and commands. With nothing typed, it switches between the programs that are open.</p>
+      <p class="body reveal">You can also type an appointment, such as "dentist 3 Dec 9", and add it to Agenda.</p>
+    </div>
+    <div class="feat-media">
+      <figure class="shot reveal">
+        <a class="lcd" href="img/5mx/launcher@3x.png"><picture><source media="(max-width: 600px)" srcset="img/5mx/launcher-m.png 470w, img/5mx/launcher-m@3x.png 1410w" sizes="calc(100vw - 52px)" width="470" height="95"><img src="img/5mx/launcher.png" srcset="img/5mx/launcher.png 640w, img/5mx/launcher@3x.png 1920w" sizes="(max-width: 720px) calc(100vw - 52px), 640px" width="640" height="240" alt="The launcher over Agenda, offering a new entry made from the words dentist 3 Dec 9." loading="lazy" decoding="async"></picture><span class="sr-only"> (the whole screen, larger)</span></a>
+        <figcaption>Adding an Agenda entry from the launcher.</figcaption>
+      </figure>
+    </div>
+    </div>
+  </div>
+</section>
+<section class="light alt feat-sec" id="pdf" aria-labelledby="pdf-title">
+  <div class="wrap">
+    <div class="feat flip">
+    <div class="feat-text">
+      <h2 id="pdf-title" class="reveal">PDF files</h2>
+      <p class="body reveal">PsiPDF reads PDF files. Any program that prints can also make a PDF. You choose the PDF printer and print as usual.</p>
+      <p class="body reveal">Share, on the Infrared icon, can also save a file as a PDF.</p>
+    </div>
+    <div class="feat-media">
+      <figure class="shot reveal">
+        <a class="lcd" href="img/5mx/pdfsave@3x.png"><picture><source media="(max-width: 600px)" srcset="img/5mx/pdfsave-m.png 320w, img/5mx/pdfsave-m@3x.png 960w" sizes="calc(100vw - 52px)" width="320" height="140"><img src="img/5mx/pdfsave.png" srcset="img/5mx/pdfsave.png 640w, img/5mx/pdfsave@3x.png 1920w" sizes="(max-width: 720px) calc(100vw - 52px), 640px" width="640" height="240" alt="Word showing a document, with the message Saved as PDF, Garden notes.pdf, at the top." loading="lazy" decoding="async"></picture><span class="sr-only"> (the whole screen, larger)</span></a>
+        <figcaption>Word has just saved a .docx file as a PDF.</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <a class="lcd" href="img/5mx/pdf@3x.png"><picture><source media="(max-width: 600px)" srcset="img/5mx/pdf-m.png 250w, img/5mx/pdf-m@3x.png 750w" sizes="calc(100vw - 52px)" width="250" height="100"><img src="img/5mx/pdf.png" srcset="img/5mx/pdf.png 640w, img/5mx/pdf@3x.png 1920w" sizes="(max-width: 720px) calc(100vw - 52px), 640px" width="640" height="172" alt="PsiPDF showing a page that was printed to PDF, with lines in several typefaces." loading="lazy" decoding="async"></picture><span class="sr-only"> (the whole screen, larger)</span></a>
+        <figcaption>A printed page open in PsiPDF.</figcaption>
+      </figure>
+    </div>
+    </div>
+  </div>
+</section>
+<section class="light feat-sec" id="files" aria-labelledby="files-title">
+  <div class="wrap">
+    <div class="feat">
+    <div class="feat-text">
+      <h2 id="files-title" class="reveal">A file manager</h2>
+      <p class="body reveal">Tab and Ctrl+Q open Files from the System screen. It shows your disks and folders as a tree, with the files beside it.</p>
+      <p class="body reveal">Deleted files go into a Bin, and you can restore them from there. Ctrl+F finds files.</p>
+    </div>
+    <div class="feat-media">
+      <figure class="shot reveal">
+        <a class="lcd" href="img/5mx/files@3x.png"><picture><source media="(max-width: 600px)" srcset="img/5mx/files-m.png 340w, img/5mx/files-m@3x.png 1020w" sizes="calc(100vw - 52px)" width="340" height="130"><img src="img/5mx/files.png" srcset="img/5mx/files.png 640w, img/5mx/files@3x.png 1920w" sizes="(max-width: 720px) calc(100vw - 52px), 640px" width="640" height="240" alt="Files showing the Bin with one deleted file in it, and the folder it came from." loading="lazy" decoding="async"></picture><span class="sr-only"> (the whole screen, larger)</span></a>
+        <figcaption>A deleted file in the Bin.</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <a class="lcd" href="img/5mx/find@3x.png"><picture><source media="(max-width: 600px)" srcset="img/5mx/find-m.png 340w, img/5mx/find-m@3x.png 1020w" sizes="calc(100vw - 52px)" width="340" height="130"><img src="img/5mx/find.png" srcset="img/5mx/find.png 640w, img/5mx/find@3x.png 1920w" sizes="(max-width: 720px) calc(100vw - 52px), 640px" width="640" height="240" alt="Files with its Find box open, waiting for a name." loading="lazy" decoding="async"></picture><span class="sr-only"> (the whole screen, larger)</span></a>
+        <figcaption>Find, in Files.</figcaption>
+      </figure>
+    </div>
+    </div>
+  </div>
+</section>
+<section class="light alt feat-sec" id="ssh" aria-labelledby="ssh-title">
+  <div class="wrap">
+    <div class="feat flip">
+    <div class="feat-text">
+      <h2 id="ssh-title" class="reveal">SSH and a serial terminal</h2>
+      <p class="body reveal">PsiTerm connects to other computers over SSH. It keeps a list of your servers and opens each one in its own tab.</p>
+      <p class="body reveal">It also works as a serial terminal.</p>
+    </div>
+    <div class="feat-media">
+      <figure class="shot reveal">
+        <a class="lcd" href="img/5mx/ssh@3x.png"><picture><source media="(max-width: 600px)" srcset="img/5mx/ssh-m.png 330w, img/5mx/ssh-m@3x.png 990w" sizes="calc(100vw - 52px)" width="330" height="235"><img src="img/5mx/ssh.png" srcset="img/5mx/ssh.png 640w, img/5mx/ssh@3x.png 1920w" sizes="(max-width: 720px) calc(100vw - 52px), 640px" width="640" height="240" alt="An SSH session in PsiTerm, with a tab for each of four example servers and the output of some commands." loading="lazy" decoding="async"></picture><span class="sr-only"> (the whole screen, larger)</span></a>
+        <figcaption>An SSH session, with example servers.</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <a class="lcd" href="img/5mx/term@3x.png"><picture><source media="(max-width: 600px)" srcset="img/5mx/term-m.png 330w, img/5mx/term-m@3x.png 990w" sizes="calc(100vw - 52px)" width="330" height="240"><img src="img/5mx/term.png" srcset="img/5mx/term.png 640w, img/5mx/term@3x.png 1920w" sizes="(max-width: 720px) calc(100vw - 52px), 640px" width="640" height="240" alt="PsiTerm&#x27;s list of saved example servers, pinned and recent." loading="lazy" decoding="async"></picture><span class="sr-only"> (the whole screen, larger)</span></a>
+        <figcaption>PsiTerm's list of servers.</figcaption>
+      </figure>
+    </div>
     </div>
   </div>
 </section>
 
-<section class="story light alt" id="how" aria-labelledby="how-title">
+<section class="light" id="how" aria-labelledby="how-title">
   <div class="wrap narrow">
     <h2 id="how-title" class="reveal">How it works</h2>
-    <p class="body-lg reveal">The 5mx's system is on a chip that can't be rewritten. Coda changes parts of it in memory while the Psion is on. It doesn't move your files, and pressing reset removes the changes.</p>
-    <p class="body-lg reveal">The programs install from a card as usual. I'm still testing it.</p>
-    <p class="body reveal">I also wrote about <a href="https://github.com/danieledge/PsiCoda/blob/main/posts/2026-11-29-5mx-system-from-memory.md">starting a changed system from memory on my 5mx</a>.</p>
+    <p class="body-lg reveal">The 5mx's system is on a chip that can't be rewritten. Coda changes parts of it in memory while the Psion is on. Its changes stay off until you turn them on, and you can turn each one off again.</p>
+    <p class="body-lg reveal">Pressing the reset button brings back Psion's own system. Your files on C: stay as they are.</p>
+    <p class="body-lg reveal">The programs install from a card as usual. In the emulator, with everything turned on, between 0.3 and 0.5 MB less memory is free.</p>
+    <p class="body-lg reveal">I'm still testing it, and so far the set has only run in an emulator. I also wrote about <a href="https://github.com/danieledge/PsiCoda/blob/main/posts/2026-11-29-5mx-system-from-memory.md">starting a changed system from memory on my 5mx</a>.</p>
   </div>
 </section>
 
-<section class="light" id="more" aria-labelledby="more-title">
+<section class="light alt" id="more" aria-labelledby="more-title">
   <div class="wrap">
-    <h2 id="more-title" class="reveal">More</h2>
-    <div class="grid three">
+    <h2 id="more-title" class="reveal">Everything else</h2>
+    <p class="body-lg narrow-text reveal">A lot of the netBook's smaller changes are here too. Tap a picture to see it larger.</p>
+    <h3 class="group-h" id="system">Around the system</h3>
+    <div class="grid two cards">
       <div class="card reveal">
-        <img src="img/5mx/share.png" width="640" height="240" alt="The Share list over a Word file." loading="lazy" decoding="async">
-        <h3>Share</h3>
+        <a class="lcd zoom" href="img/5mx/c-share@3x.png"><span class="scr"><img src="img/5mx/c-share.png" srcset="img/5mx/c-share.png 320w, img/5mx/c-share@3x.png 960w" sizes="(max-width: 720px) min(calc(100vw - 84px), 320px), 320px" width="320" height="170" alt="The Share list for a Word file: Email, Save as PDF, Copy to card and Infrared." loading="lazy" decoding="async"></span><span class="sr-only"> (larger)</span></a>
+        <h4>Share</h4>
         <p>Tapping the Infrared icon now lets you email a file, save it as a PDF, copy it to the card or send it by infrared.</p>
       </div>
       <div class="card reveal">
-        <img src="img/5mx/openwith.png" width="640" height="240" alt="The Open with dialog on the System screen." loading="lazy" decoding="async">
-        <h3>Open with</h3>
+        <a class="lcd zoom" href="img/5mx/c-openwith@3x.png"><span class="scr"><img src="img/5mx/c-openwith.png" srcset="img/5mx/c-openwith.png 420w, img/5mx/c-openwith@3x.png 1260w" sizes="(max-width: 720px) min(calc(100vw - 84px), 420px), 420px" width="420" height="190" alt="The Open with dialog, with Word chosen as the program." loading="lazy" decoding="async"></span><span class="sr-only"> (larger)</span></a>
+        <h4>Open with</h4>
         <p>Shift+Fn+Enter on a file lets you pick which program opens it.</p>
       </div>
       <div class="card reveal">
-        <img src="img/5mx/term.png" width="640" height="240" alt="PsiTerm&#x27;s list of saved servers." loading="lazy" decoding="async">
-        <h3>SSH</h3>
-        <p>PsiTerm connects to other computers over SSH. It also works as a serial terminal.</p>
-      </div>
-      <div class="card reveal">
-        <img src="img/5mx/quickadd.png" width="640" height="240" alt="Agenda&#x27;s Quick add dialog." loading="lazy" decoding="async">
-        <h3>Quick add in Agenda</h3>
-        <p>You can type something like "lunch sam 1pm" and Agenda creates the entry.</p>
-      </div>
-      <div class="card reveal">
-        <img src="img/5mx/order.png" width="640" height="240" alt="The Extras bar order dialog." loading="lazy" decoding="async">
-        <h3>Your own Extras bar</h3>
+        <a class="lcd zoom" href="img/5mx/c-order@3x.png"><span class="scr"><img src="img/5mx/c-order.png" srcset="img/5mx/c-order.png 370w, img/5mx/c-order@3x.png 1110w" sizes="(max-width: 720px) min(calc(100vw - 84px), 370px), 370px" width="370" height="200" alt="The Extras bar order dialog, arranged in Coda&#x27;s order." loading="lazy" decoding="async"></span><span class="sr-only"> (larger)</span></a>
+        <h4>Your own Extras bar</h4>
         <p>Put the Extras bar in Coda's order, A to Z or your own.</p>
       </div>
       <div class="card reveal">
-        <img src="img/5mx/clips.png" width="640" height="240" alt="The Clips dialog listing two recent clips." loading="lazy" decoding="async">
-        <h3>Clipboard history</h3>
+        <a class="lcd zoom" href="img/5mx/c-clips@3x.png"><span class="scr"><img src="img/5mx/c-clips.png" srcset="img/5mx/c-clips.png 410w, img/5mx/c-clips@3x.png 1230w" sizes="(max-width: 720px) min(calc(100vw - 84px), 410px), 410px" width="410" height="207" alt="The Clips dialog listing two recent clips." loading="lazy" decoding="async"></span><span class="sr-only"> (larger)</span></a>
+        <h4>Clipboard history</h4>
         <p>Clips keeps what you copied recently, and texts you save.</p>
       </div>
       <div class="card reveal">
-        <img src="img/5mx/fonts.png" width="640" height="240" alt="Word&#x27;s list of typefaces." loading="lazy" decoding="async">
-        <h3>Typefaces</h3>
+        <a class="lcd zoom" href="img/5mx/c-fonts@3x.png"><span class="scr"><img src="img/5mx/c-fonts.png" srcset="img/5mx/c-fonts.png 324w, img/5mx/c-fonts@3x.png 810w" sizes="(max-width: 720px) min(calc(100vw - 84px), 243px), 243px" width="243" height="189" alt="Word&#x27;s list of typefaces, with DejaVu Sans Mono, Inter and Noto Serif added." loading="lazy" decoding="async"></span><span class="sr-only"> (larger)</span></a>
+        <h4>Typefaces</h4>
         <p>I've added Inter, Noto Serif and DejaVu Sans Mono. They work when you save a document as a PDF.</p>
       </div>
       <div class="card reveal">
-        <img src="img/5mx/pictures.png" width="640" height="240" alt="A photograph of two parrots in greys." loading="lazy" decoding="async">
-        <h3>Pictures</h3>
+        <a class="lcd zoom" href="img/5mx/c-pictures@3x.png"><span class="scr"><img src="img/5mx/c-pictures.png" srcset="img/5mx/c-pictures.png 570w, img/5mx/c-pictures@3x.png 1140w" sizes="(max-width: 720px) min(calc(100vw - 84px), 342px), 342px" width="342" height="144" alt="A photograph of two parrots in greys, in PsiView." loading="lazy" decoding="async"></span><span class="sr-only"> (larger)</span></a>
+        <h4>Pictures</h4>
         <p>PsiView shows JPEG, PNG and GIF files.</p>
       </div>
+    </div>
+    <h3 class="group-h" id="agenda">Agenda and alarms</h3>
+    <div class="grid two cards">
       <div class="card reveal">
-        <img src="img/5mx/toolbar.png" width="640" height="240" alt="The foot of the toolbar enlarged, with the time, power, memory and connection." loading="lazy" decoding="async">
-        <h3>Toolbar</h3>
-        <p>The bottom of the toolbar can show the time, battery, free memory and whether you're online.</p>
+        <a class="lcd zoom" href="img/5mx/c-quickadd@3x.png"><span class="scr"><img src="img/5mx/c-quickadd.png" srcset="img/5mx/c-quickadd.png 408w, img/5mx/c-quickadd@3x.png 1224w" sizes="(max-width: 720px) min(calc(100vw - 84px), 408px), 408px" width="408" height="165" alt="Agenda&#x27;s Quick add dialog turning lunch sam 1pm into an entry for tomorrow at 1pm." loading="lazy" decoding="async"></span><span class="sr-only"> (larger)</span></a>
+        <h4>Quick add</h4>
+        <p>Type something like "lunch sam 1pm" and Agenda makes the entry.</p>
       </div>
       <div class="card reveal">
-        <img src="img/5mx/world.png" width="640" height="240" alt="The foot of the toolbar enlarged, with the times in New York and La Paz." loading="lazy" decoding="async">
-        <h3>World clock</h3>
-        <p>It can show the time in two other cities instead.</p>
+        <a class="lcd zoom" href="img/5mx/c-details@3x.png"><span class="scr"><img src="img/5mx/c-details.png" srcset="img/5mx/c-details.png 320w, img/5mx/c-details@3x.png 960w" sizes="(max-width: 720px) min(calc(100vw - 84px), 320px), 320px" width="320" height="188" alt="The Entry details dialog with Place, Calendar, Time zone and Attendees." loading="lazy" decoding="async"></span><span class="sr-only"> (larger)</span></a>
+        <h4>Entry details</h4>
+        <p>An entry can have a place, a calendar, a time zone and attendees.</p>
       </div>
       <div class="card reveal">
-        <img src="img/5mx/calc.png" width="640" height="240" alt="PsiCalc as a desk calculator." loading="lazy" decoding="async">
-        <h3>Calculator</h3>
-        <p>PsiCalc has desk, scientific and unit conversion views.</p>
+        <a class="lcd zoom" href="img/5mx/c-calendars@3x.png"><span class="scr"><img src="img/5mx/c-calendars.png" srcset="img/5mx/c-calendars.png 192w, img/5mx/c-calendars@3x.png 576w" sizes="(max-width: 720px) min(calc(100vw - 84px), 192px), 192px" width="192" height="214" alt="The Calendars shown dialog with Work, Home, Family, School, Birthdays and Club ticked." loading="lazy" decoding="async"></span><span class="sr-only"> (larger)</span></a>
+        <h4>Calendars</h4>
+        <p>Put entries in calendars, and choose which ones Agenda shows.</p>
+      </div>
+      <div class="card reveal">
+        <a class="lcd zoom" href="img/5mx/c-snooze@3x.png"><span class="scr"><img src="img/5mx/c-snooze.png" srcset="img/5mx/c-snooze.png 330w, img/5mx/c-snooze@3x.png 990w" sizes="(max-width: 720px) min(calc(100vw - 84px), 330px), 330px" width="330" height="155" alt="An alarm screen saying the alarm is snoozed for 15 minutes." loading="lazy" decoding="async"></span><span class="sr-only"> (larger)</span></a>
+        <h4>Snooze</h4>
+        <p>Alarms snooze in steps of 5, 15 and 60 minutes, then a day.</p>
+      </div>
+      <div class="card reveal">
+        <a class="lcd zoom" href="img/5mx/c-missed@3x.png"><span class="scr"><img src="img/5mx/c-missed.png" srcset="img/5mx/c-missed.png 315w, img/5mx/c-missed@3x.png 945w" sizes="(max-width: 720px) min(calc(100vw - 84px), 315px), 315px" width="315" height="115" alt="The Missed alarms list with one alarm in it." loading="lazy" decoding="async"></span><span class="sr-only"> (larger)</span></a>
+        <h4>Missed alarms</h4>
+        <p>A list shows the alarms you missed.</p>
+      </div>
+    </div>
+    <h3 class="group-h" id="tools">Memory, settings and tools</h3>
+    <div class="grid two cards">
+      <div class="card reveal">
+        <a class="lcd zoom" href="img/5mx/c-calc@3x.png"><span class="scr"><img src="img/5mx/c-calc.png" srcset="img/5mx/c-calc.png 335w, img/5mx/c-calc@3x.png 1005w" sizes="(max-width: 720px) min(calc(100vw - 84px), 335px), 335px" width="335" height="166" alt="PsiCalc converting 12 kilometres into metres, inches, feet and yards." loading="lazy" decoding="async"></span><span class="sr-only"> (larger)</span></a>
+        <h4>Calculator</h4>
+        <p>PsiCalc has desk, scientific and conversion views. It can fetch currency rates.</p>
+      </div>
+      <div class="card reveal">
+        <a class="lcd zoom" href="img/5mx/c-memory@3x.png"><span class="scr"><img src="img/5mx/c-memory.png" srcset="img/5mx/c-memory.png 447w, img/5mx/c-memory@3x.png 1341w" sizes="(max-width: 720px) min(calc(100vw - 84px), 447px), 447px" width="447" height="212" alt="The Memory dialog showing free memory, programs, pictures and the internal disk." loading="lazy" decoding="async"></span><span class="sr-only"> (larger)</span></a>
+        <h4>Memory</h4>
+        <p>A Memory page shows what is using memory, and frees some when it runs low.</p>
+      </div>
+      <div class="card reveal">
+        <a class="lcd zoom" href="img/5mx/c-backup@3x.png"><span class="scr"><img src="img/5mx/c-backup.png" srcset="img/5mx/c-backup.png 470w, img/5mx/c-backup@3x.png 1410w" sizes="(max-width: 720px) min(calc(100vw - 84px), 470px), 470px" width="470" height="155" alt="A backup of C: to the card in progress." loading="lazy" decoding="async"></span><span class="sr-only"> (larger)</span></a>
+        <h4>Backup</h4>
+        <p>Back up C: to a card, and restore it.</p>
+      </div>
+      <div class="card reveal">
+        <a class="lcd zoom" href="img/5mx/c-setup@3x.png"><span class="scr"><img src="img/5mx/c-setup.png" srcset="img/5mx/c-setup.png 302w, img/5mx/c-setup@3x.png 906w" sizes="(max-width: 720px) min(calc(100vw - 84px), 302px), 302px" width="302" height="190" alt="The Quick setup dialog with four settings ticked." loading="lazy" decoding="async"></span><span class="sr-only"> (larger)</span></a>
+        <h4>Quick setup</h4>
+        <p>Quick setup changes a new 5mx's settings in one go.</p>
+      </div>
+      <div class="card reveal">
+        <a class="lcd zoom" href="img/5mx/c-toolbar@3x.png"><span class="scr"><img src="img/5mx/c-toolbar.png" srcset="img/5mx/c-toolbar.png 204w, img/5mx/c-toolbar@3x.png 544w" sizes="(max-width: 720px) min(calc(100vw - 84px), 170px), 170px" width="170" height="175" alt="The foot of the toolbar enlarged, showing 10:11, 100%, 13 MB free and Offline." loading="lazy" decoding="async"></span><span class="sr-only"> (larger)</span></a>
+        <h4>Toolbar</h4>
+        <p>An optional toolbar shows the time, battery, free memory and whether you're online. Tap one for more.</p>
+      </div>
+      <div class="card reveal">
+        <a class="lcd zoom" href="img/5mx/c-world@3x.png"><span class="scr"><img src="img/5mx/c-world.png" srcset="img/5mx/c-world.png 204w, img/5mx/c-world@3x.png 544w" sizes="(max-width: 720px) min(calc(100vw - 84px), 170px), 170px" width="170" height="170" alt="The foot of the toolbar enlarged, showing the times in New York and La Paz." loading="lazy" decoding="async"></span><span class="sr-only"> (larger)</span></a>
+        <h4>World clock</h4>
+        <p>The same space can show the time in two other cities.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="light alt" id="features" aria-labelledby="features-title">
+<section class="light" id="features" aria-labelledby="features-title">
   <div class="wrap">
     <h2 id="features-title" class="reveal">Full list of features</h2>
     <p class="body-lg narrow-text reveal">This is what's in the version I'm testing. It could change before it's released.</p>
@@ -219,6 +368,16 @@
         </ul>
       </div>
       <div class="card reveal">
+        <h3>Online</h3>
+        <ul class="feature-list">
+          <li>Email and calendar with PsiMail</li>
+          <li>Agenda and Contacts sync over CalDAV and CardDAV</li>
+          <li>A web browser</li>
+          <li>An SSH and serial terminal</li>
+          <li>Linux programs with PsiLinux</li>
+        </ul>
+      </div>
+      <div class="card reveal">
         <h3>System screen and programs</h3>
         <ul class="feature-list">
           <li>Tab and Ctrl+Q open the file manager</li>
@@ -230,7 +389,7 @@
           <li>Three grey themes: Psion, Graphite and Dark</li>
           <li>Wallpapers</li>
           <li>A new calculator with unit and currency conversion</li>
-          <li>A music player</li>
+          <li>An MP3 player. Its sound hasn't been tried on a real 5mx yet</li>
         </ul>
       </div>
       <div class="card reveal">
@@ -249,24 +408,6 @@
         </ul>
       </div>
       <div class="card reveal">
-        <h3>Online</h3>
-        <ul class="feature-list">
-          <li>Email and calendar with PsiMail</li>
-          <li>Agenda and Contacts sync over CalDAV and CardDAV</li>
-          <li>A web browser</li>
-          <li>An SSH and serial terminal</li>
-          <li>Linux programs with PsiLinux</li>
-        </ul>
-      </div>
-      <div class="card reveal">
-        <h3>Toolbar</h3>
-        <ul class="feature-list">
-          <li>The time, battery, free memory and connection</li>
-          <li>A clock for two other cities</li>
-          <li>Tap the battery, memory or connection for more</li>
-        </ul>
-      </div>
-      <div class="card reveal">
         <h3>Memory, power and looking after your 5mx</h3>
         <ul class="feature-list">
           <li>A list of what's using memory, with ways to free it</li>
@@ -278,6 +419,14 @@
           <li>Start-up settings</li>
           <li>Screenshots</li>
           <li>Diagnostics for tracking down problems</li>
+        </ul>
+      </div>
+      <div class="card reveal">
+        <h3>The optional toolbar</h3>
+        <ul class="feature-list">
+          <li>The time, battery, free memory and connection</li>
+          <li>A clock for two other cities</li>
+          <li>Tap the battery, memory or connection for more</li>
         </ul>
       </div>
     </div>
@@ -301,7 +450,7 @@
       <div>
         <h2 class="footer-h">With thanks</h2>
         <p>Fonts: Inter, Noto Serif (SIL Open Font License) and DejaVu (Bitstream Vera licence).</p>
-        <p>Links 2 in PsiWeb, MuPDF in the PDF viewer, and the Kodak photo of the parrots.</p>
+        <p>Links 2 in PsiWeb, MuPDF in the PDF viewer, Alpine Linux in PsiLinux, and the Kodak photo of the parrots.</p>
         <p>Ideas from the Psion community's own programs.</p>
       </div>
     </div>
