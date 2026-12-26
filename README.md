@@ -1,5 +1,7 @@
 # Coda for the Psion netBook
 
+> **New version published: Coda Beta 1.08.** Back up your card and your Internal disk (C:) first, then follow the [update instructions](https://danieledge.github.io/coda/install.html#update). [Download Beta 1.08](https://github.com/danieledge/coda/releases/tag/beta-1.08).
+
 **Your netBook, brought forward.** Coda is a modernised system for the Psion netBook: new programs for email, the web, SSH, PDFs, pictures, music and Linux, themes and smooth text, more free memory, and a lot of small fixes. It comes as one zip that you unzip onto the netBook's CompactFlash card. Psion's own system is on the card beside it, so you can always go back.
 
 The name is a musical term: a coda is the closing passage that brings a piece to its proper end, and this finishes what Psion didn't.
@@ -27,6 +29,21 @@ The name is a musical term: a coda is the closing passage that brings a piece to
 4. Eject the card properly, put it in the netBook, and start up from cold.
 
 The [install guide](https://danieledge.github.io/coda/install.html) has the details, and how to go back to Psion's own system.
+
+## Changelog
+
+**Beta 1.08** (26 December 2026)
+- Welcome, a short tour that opens by itself after the first start. Control panel, Welcome opens it again.
+- If C: is new and the card holds a backup, PsiBoot asks whether to restore it. Later, choose Restore in PsiBoot.
+- Shortcut keys (Ctrl+Fn and a letter) for documents and Control panel items.
+- Extras bar: Control panel, Programs, Order, Columns, Standard or Narrow (56 programs instead of 49).
+- Every CompactFlash card has its picture in the disk list, and a second card has its own colour.
+- Sheet: a file you only looked at is not saved again, and Ctrl+E closes it with no question.
+
+**Beta 1.07** (25 November 2026)
+- Minor bug fixes, and a fix for a battery drain.
+
+Every release, with its notes and checksum, is on the [Releases page](https://github.com/danieledge/coda/releases).
 
 ## Status
 
