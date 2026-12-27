@@ -201,16 +201,16 @@
   <div class="wrap narrow">
     <p class="eyebrow reveal">Updates</p>
     <h2 id="update-title" class="reveal">Updating Coda.</h2>
-    <p class="body-lg reveal">Starting a new Coda empties the Internal disk (C:). Back it up first, then bring it back. These steps are for Coda Beta 1.05 and 1.06, and 1.03.</p>
+    <p class="body-lg reveal">The first start of a new Coda empties the Internal disk (C:). Back up C: and the card before you start, then bring your backup back. These steps are for updating to Coda Beta 1.08 from any earlier Coda.</p>
 
     <ol class="plain-list body reveal">
       <li><strong>PsiTerm users only.</strong> SSH keys and saved server passwords are left out of backups. Close PsiTerm. On the System screen press <kbd>Ctrl+K</kbd> and tick Show &lsquo;System&rsquo; folder. On the Internal disk, open System, then Apps. Select the PsiTerm folder and press <kbd>Ctrl+C</kbd>. Go to the top folder of the card and press <kbd>Ctrl+V</kbd>. This copy holds your private keys, so look after it.</li>
-      <li><strong>Back up.</strong> Do this in Coda, not in Psion&rsquo;s own system. Open PsiBoot from the Extras bar. Choose Backup, Back up C: to the card (<kbd>Shift+Ctrl+B</kbd>). Answer Yes if it asks. Wait until the new backup is listed.</li>
-      <li><strong>Save the card.</strong> Switch off and put the card in your computer. Copy everything on it to a folder on your computer.</li>
+      <li><strong>Back up C:.</strong> Do this in your current Coda, not in Psion&rsquo;s own system. Open PsiBoot from the Extras bar. Choose Backup, Back up C: to the card (<kbd>Shift+Ctrl+B</kbd>), and answer Yes if it asks. Wait until the new backup is listed.</li>
+      <li><strong>Save the card.</strong> Switch off and put the card in your computer. Copy everything on it to a folder on your computer. This keeps your backup safe.</li>
       <li><strong>Unzip the new Coda onto the card</strong> and replace files when asked. Never delete or replace a whole folder: your Linux files are in the Linux folder. On Windows, use Extract All and set the card&rsquo;s top folder as the destination, not a new folder. On a Mac, do not drag folders in the Finder. Type this in Terminal, with your zip&rsquo;s name and your card&rsquo;s name: <code>unzip -o ~/Downloads/Coda.zip -d /Volumes/CARD</code></li>
       <li><strong>Copy your own versions back,</strong> if you changed an example file, a Word template or PsiTerm&rsquo;s Extra snippets file. Use the copy from step 3. Then eject the card.</li>
-      <li><strong>Start from cold.</strong> Put the card in. Unplug the mains adapter, take the main battery pack out for a few seconds (leave the backup battery alone), put it back and switch on. Wait for Preparing Coda to finish.</li>
-      <li><strong>Restore.</strong> If PsiBoot asks to restore C:, answer Yes. If it doesn&rsquo;t ask, open PsiBoot, choose Backup, Restore C: from the card (<kbd>Shift+Ctrl+R</kbd>), pick your backup and answer Yes. When it asks Restart now, answer Yes. Don&rsquo;t make a new backup before you have restored.</li>
+      <li><strong>Start from cold.</strong> Put the card in. Unplug the mains adapter, take the main battery pack out for a few seconds (leave the backup battery alone), put it back and switch on. Wait for Preparing Coda to finish. If PsiBoot asks a question first, see the next step.</li>
+      <li><strong>Restore.</strong> If PsiBoot asks whether to restore C: from your backup, answer Yes. Welcome opens after that. If PsiBoot doesn&rsquo;t ask, open PsiBoot, choose Backup, Restore C: from the card (<kbd>Shift+Ctrl+R</kbd>), pick your backup and answer Yes. When it asks Restart now, answer Yes. Don&rsquo;t make a new backup before you have restored. Welcome has a page on backing up, and says where Restore is.</li>
       <li><strong>Restart once more.</strong> In PsiBoot choose File, Restart (<kbd>Shift+Ctrl+T</kbd>). Your choice of program icons comes back.</li>
       <li><strong>PsiTerm users:</strong> close PsiTerm. Tick Show &lsquo;System&rsquo; folder again. Copy the PsiTerm folder from the card into System, Apps on the Internal disk. Answer Yes to copy into the folder, then Yes to all. Delete the folder from the card.</li>
     </ol>
