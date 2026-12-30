@@ -1,6 +1,6 @@
 # Coda for the Psion netBook
 
-> **New version published: Coda Beta 1.08.** Back up your card and your Internal disk (C:) first, then follow the [update instructions](https://danieledge.github.io/coda/install.html#update). [Download Beta 1.08](https://github.com/danieledge/coda/releases/tag/beta-1.08).
+> **New version published: Coda Beta 1.09.** Back up your card and your Internal disk (C:) first, then follow the [update instructions](https://danieledge.github.io/coda/install.html#update). [Download Beta 1.09](https://github.com/danieledge/coda/releases/tag/beta-1.09).
 
 **Your netBook, brought forward.** Coda is a modernised system for the Psion netBook: new programs for email, the web, SSH, PDFs, pictures, music and Linux, themes and smooth text, more free memory, and a lot of small fixes. It comes as one zip that you unzip onto the netBook's CompactFlash card. Psion's own system is on the card beside it, so you can always go back.
 
@@ -31,6 +31,15 @@ The name is a musical term: a coda is the closing passage that brings a piece to
 The [install guide](https://danieledge.github.io/coda/install.html) has the details, and how to go back to Psion's own system.
 
 ## Changelog
+
+**Beta 1.09** (30 December 2026)
+- Word and Sheet: when saving over a Word or Excel file would lose something, the question has a third button, Save as... (Ctrl+S).
+- Welcome has Help and About on its Tools menu, and a page, If something goes wrong.
+- PsiBoot has shortcut keys, shown beside each command and in Help.
+- PsiWeb 1.11: with no Internet service set up, it says to set one up in the Control panel.
+- PsiBoot: a restore of C: that could not be made is offered again at each start. Ctrl+Menu works after a backup.
+- A shortcut key for a document opens the file when its program no longer has it open.
+- Plainer wording in messages and Help in PsiBoot, PsiHub and Files.
 
 **Beta 1.08** (26 December 2026)
 - Welcome, a short tour that opens by itself after the first start. Control panel, Welcome opens it again.
